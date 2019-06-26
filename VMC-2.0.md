@@ -8,7 +8,7 @@ When I started this project, I was pretty much making things up as I went along.
 
 Version 2.0 is doing just that: dumping multiple Arduinos and using the CD74HC4067 multiplexers to have access to dozens of control pots.
 
-I believe I paid $8 for a Leonardo (which gives us 12 analog inputs, and thus, 12 multiplexers) and the multiplexers were less than $3 each (so I bought 10). Some simple math shows this technically allows for 192 CC devices! Now, the thing is, MIDI only supports 160 CC devices per channel, but that's still an impressive amount of controls for $11 in hardware (minus the cost of the pots -- which are cheap).
+I believe I paid $8 for a Leonardo (which gives us 12 analog inputs, and thus, 12 multiplexers) and the multiplexers were less than $3 each (so I bought 10). Some simple math shows this technically allows for 192 CC devices! Now, the thing is, MIDI only supports 160 CC devices per channel, but that's still an impressive amount of controls for ~$50 in hardware (don't remember what I paid for the pots and knobs, but they were cheap).
 
 #### State of version 2.0
 
