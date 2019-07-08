@@ -10,3 +10,8 @@ I'm assuming a couple of issues:
 Also:
 
 * I currently have the power lead chained from one pot to the next, etc; I have a feeling this is a **bad** idea. I'm going to rewire the power leads to come from a single source the to each pot **individually** and see if that fixes the pots not responding.
+
+# Change to hardware
+
+* Replaced the 5k pots with 10k pots
+* Replaced the Leonardos with Pro Micros
